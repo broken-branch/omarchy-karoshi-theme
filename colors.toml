@@ -1,0 +1,34 @@
+# Karoshi: the city after hours. Sampled from its three backgrounds.
+# Neutrals = wet concrete under teal fog, text = cold monitor white,
+# accent = sodium lamp amber, red = neon signage, cyan = hologram glow.
+mode = "dark"
+
+accent = "#ffab52"
+selection = "#1d3c42"
+muted = "#62777b"
+
+background = "#0c1417"
+dark_background = "#090f11"
+darker_background = "#06090b"
+lighter_background = "#1a282c"
+
+foreground = "#cfd9d8"
+dark_foreground = "#71868a"
+light_foreground = "#b4c3c4"
+bright_foreground = "#edf3f2"
+
+red = "#f0506a"
+yellow = "#f2c46d"
+orange = "#f59a4c"
+green = "#63c9a0"
+cyan = "#45c8d0"
+blue = "#5aa2e0"
+magenta = "#b98cf0"
+brown = "#7a5a48"
+
+bright_red = "#ff7389"
+bright_yellow = "#ffd98f"
+bright_green = "#8be0bb"
+bright_cyan = "#7fe3e8"
+bright_blue = "#8fc1f0"
+bright_magenta = "#d3b0ff"
